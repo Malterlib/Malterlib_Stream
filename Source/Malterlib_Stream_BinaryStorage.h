@@ -76,7 +76,7 @@ namespace NMib::NStream
 		NContainer::CIOByteVector f_Flatten() const;
 
 		template <typename tf_FVisitor>
-		void f_VisitSpans(tf_FVisitor &&_fVisitor) const;
+		void f_VisitSpans(DMibRunsGivenFunctionInPlace tf_FVisitor &&_fVisitor) const;
 
 		static constexpr umint mc_AdoptThreshold = 128; // Below this size, copying costs less than segment bookkeeping.
 

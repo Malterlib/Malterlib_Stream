@@ -7,7 +7,7 @@ namespace NMib::NStream
 {
 	// Calls _fVisitor(data, length) for nonempty spans in logical order, recursively flattening nested storages.
 	template <typename tf_FVisitor>
-	void CBinaryStorage::f_VisitSpans(tf_FVisitor &&_fVisitor) const
+	void CBinaryStorage::f_VisitSpans(DMibRunsGivenFunctionInPlace tf_FVisitor &&_fVisitor) const
 	{
 		if (mp_FirstSegment.m_Kind == CFirstSegment::EKind::mc_Local)
 		{
