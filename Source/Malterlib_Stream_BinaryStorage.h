@@ -108,7 +108,7 @@ namespace NMib::NStream
 		void fp_RemoveTailSegment();
 
 		template <typename tf_FVisitor>
-		void fp_VisitSegmentSpans(CSegment const &_Segment, tf_FVisitor &_fVisitor) const;
+		void fp_VisitSegmentSpans(CSegment const &_Segment, DMibRunsGivenFunctionInPlace tf_FVisitor &_fVisitor) const;
 
 		NContainer::CIOByteVector mp_Storage;
 		CFirstSegment mp_FirstSegment;

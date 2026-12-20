@@ -30,7 +30,7 @@ namespace NMib::NStream
 	}
 
 	template <typename tf_FVisitor>
-	void CBinaryStorage::fp_VisitSegmentSpans(CSegment const &_Segment, tf_FVisitor &_fVisitor) const
+	void CBinaryStorage::fp_VisitSegmentSpans(CSegment const &_Segment, DMibRunsGivenFunctionInPlace tf_FVisitor &_fVisitor) const
 	{
 		_Segment.f_Visit
 			(
