@@ -334,13 +334,13 @@ namespace NMib::NStream
 	}
 
 	template <typename t_CStreamType>
-	void TCBinaryStreamStoragePtr<t_CStreamType>::f_OpenRead(CBinaryStorage const &_Storage)
+	void TCBinaryStreamStoragePtr<t_CStreamType>::f_OpenRead(DMibKeepsArgument CBinaryStorage const &_Storage)
 	{
 		f_OpenRead(_Storage, 0, _Storage.f_GetTotalLength());
 	}
 
 	template <typename t_CStreamType>
-	void TCBinaryStreamStoragePtr<t_CStreamType>::f_OpenRead(CBinaryStorage const &_Storage, umint _Offset, umint _Length)
+	void TCBinaryStreamStoragePtr<t_CStreamType>::f_OpenRead(DMibKeepsArgument CBinaryStorage const &_Storage, umint _Offset, umint _Length)
 	{
 		if (_Offset > _Storage.f_GetTotalLength() || _Length > _Storage.f_GetTotalLength() - _Offset)
 			DMibError("Binary storage stream range exceeds storage length");

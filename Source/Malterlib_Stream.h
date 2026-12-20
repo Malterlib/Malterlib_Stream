@@ -306,7 +306,7 @@ namespace NMib::NStream
 	{
 		using CType = t_CType;
 
-		TCBinaryStreamUnsafeWrapper(t_CType &_Data);
+		TCBinaryStreamUnsafeWrapper(DMibKeepsArgument t_CType &_Data);
 		TCBinaryStreamUnsafeWrapper &operator = (TCBinaryStreamUnsafeWrapper const &_Other) = delete;
 
 		CType &m_Data;

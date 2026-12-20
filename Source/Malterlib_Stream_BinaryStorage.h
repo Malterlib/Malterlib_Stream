@@ -182,8 +182,8 @@ namespace NMib::NStream
 		TCBinaryStreamStoragePtr(TCBinaryStreamStoragePtr const &_Other) = delete;
 		TCBinaryStreamStoragePtr &operator = (TCBinaryStreamStoragePtr const &_Other) = delete;
 
-		void f_OpenRead(CBinaryStorage const &_Storage);
-		void f_OpenRead(CBinaryStorage const &_Storage, umint _Offset, umint _Length);
+		void f_OpenRead(DMibKeepsArgument CBinaryStorage const &_Storage);
+		void f_OpenRead(DMibKeepsArgument CBinaryStorage const &_Storage, umint _Offset, umint _Length);
 
 		void f_FeedBytes(void const *_pMem, umint _nBytes);
 		void f_ConsumeBytes(void *_pMem, umint _nBytes);

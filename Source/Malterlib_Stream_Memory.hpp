@@ -595,7 +595,7 @@ namespace NMib::NStream
 	}
 
 	template <typename t_CStreamType, typename t_CVector>
-	TCBinaryStreamMemoryConstRef<t_CStreamType, t_CVector>::TCBinaryStreamMemoryConstRef(CStorage const &_Buffer)
+	TCBinaryStreamMemoryConstRef<t_CStreamType, t_CVector>::TCBinaryStreamMemoryConstRef(DMibKeepsArgument CStorage const &_Buffer)
 		: mp_Buffer(_Buffer)
 	{
 		mp_Position = 0;

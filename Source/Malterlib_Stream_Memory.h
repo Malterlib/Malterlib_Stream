@@ -124,7 +124,7 @@ namespace NMib::NStream
 
 		DMibStreamImplementOperators(TCBinaryStreamMemoryConstRef);
 
-		TCBinaryStreamMemoryConstRef(CStorage const &_Buffer);
+		TCBinaryStreamMemoryConstRef(DMibKeepsArgument CStorage const &_Buffer);
 
 		void *f_GetBuffer();
 		void const *f_GetBufferConst() const;

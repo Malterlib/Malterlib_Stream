@@ -238,7 +238,7 @@ namespace NMib::NStream
 	}
 
 	template <typename t_CType>
-	TCBinaryStreamUnsafeWrapper<t_CType>::TCBinaryStreamUnsafeWrapper(t_CType &_Data)
+	TCBinaryStreamUnsafeWrapper<t_CType>::TCBinaryStreamUnsafeWrapper(DMibKeepsArgument t_CType &_Data)
 		: m_Data(_Data)
 	{
 	}
