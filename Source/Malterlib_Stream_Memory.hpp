@@ -722,7 +722,7 @@ namespace NMib::NStream
 	}
 
 	template <typename t_CStreamType>
-	void TCBinaryStreamMemoryPtr<t_CStreamType>::f_OpenRead(void const *_pData, umint _Length)
+	void TCBinaryStreamMemoryPtr<t_CStreamType>::f_OpenRead(DMibKeepsArgument void const *_pData, umint _Length)
 	{
 		mp_pMemoryData = (uint8 *)_pData;
 		mp_Length = _Length;
@@ -731,7 +731,7 @@ namespace NMib::NStream
 
 	template <typename t_CStreamType>
 	template <typename tf_CVector>
-	void TCBinaryStreamMemoryPtr<t_CStreamType>::f_OpenRead(tf_CVector const &_Buffer)
+	void TCBinaryStreamMemoryPtr<t_CStreamType>::f_OpenRead(DMibKeepsArgument tf_CVector const &_Buffer)
 	{
 		mp_pMemoryData = (uint8 *)_Buffer.f_GetArray();
 		mp_Length = _Buffer.f_GetLen();
@@ -914,7 +914,7 @@ namespace NMib::NStream
 	}
 
 	template <typename t_CStreamType>
-	void TCBinaryStreamConstMemoryPtr<t_CStreamType>::f_OpenRead(void const *_pData, umint _Length)
+	void TCBinaryStreamConstMemoryPtr<t_CStreamType>::f_OpenRead(DMibKeepsArgument void const *_pData, umint _Length)
 	{
 		mp_pMemoryData = (uint8 *)_pData;
 		mp_Length = _Length;
@@ -923,7 +923,7 @@ namespace NMib::NStream
 
 	template <typename t_CStreamType>
 	template <typename tf_CVector>
-	void TCBinaryStreamConstMemoryPtr<t_CStreamType>::f_OpenRead(tf_CVector const &_Buffer)
+	void TCBinaryStreamConstMemoryPtr<t_CStreamType>::f_OpenRead(DMibKeepsArgument tf_CVector const &_Buffer)
 	{
 		mp_pMemoryData = (uint8 *)_Buffer.f_GetArray();
 		mp_Length = _Buffer.f_GetLen();

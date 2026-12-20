@@ -168,9 +168,9 @@ namespace NMib::NStream
 		DMibStreamImplementOperators(TCBinaryStreamMemoryPtr);
 
 		TCBinaryStreamMemoryPtr();
-		void f_OpenRead(void const *_pData, umint _Length);
+		void f_OpenRead(DMibKeepsArgument void const *_pData, umint _Length);
 		template <typename tf_CVector>
-		void f_OpenRead(tf_CVector const &_Buffer);
+		void f_OpenRead(DMibKeepsArgument tf_CVector const &_Buffer);
 
 		void f_OpenReadWrite(void *_pData, umint _MaxLength, umint _Length = 0);
 		template <typename tf_CVector>
@@ -216,9 +216,9 @@ namespace NMib::NStream
 		TCBinaryStreamConstMemoryPtr();
 		TCBinaryStreamConstMemoryPtr(TCBinaryStreamConstMemoryPtr &&_ToMove);
 		TCBinaryStreamConstMemoryPtr &operator = (TCBinaryStreamConstMemoryPtr &&_ToMove);
-		void f_OpenRead(void const *_pData, umint _Length);
+		void f_OpenRead(DMibKeepsArgument void const *_pData, umint _Length);
 		template <typename tf_CVector>
-		void f_OpenRead(tf_CVector const &_Buffer);
+		void f_OpenRead(DMibKeepsArgument tf_CVector const &_Buffer);
 
 		void f_FeedBytes(void const *_pMem, umint _nBytes);
 		void f_ConsumeBytes(void *_pMem, umint _nBytes);
