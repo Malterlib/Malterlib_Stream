@@ -765,13 +765,13 @@ namespace NMib::NStream
 	}
 
 	template <typename tf_CType>
-	inline_small TCBinaryStreamUnsafeWrapper<tf_CType> fg_GetUnsafeStreamWrapper(tf_CType &_Type)
+	inline_small TCBinaryStreamUnsafeWrapper<tf_CType> fg_GetUnsafeStreamWrapper(DMibReturnsPart() tf_CType &_Type)
 	{
 		return TCBinaryStreamUnsafeWrapper<tf_CType>(_Type);
 	}
 
 	template <typename tf_CType>
-	inline_small TCBinaryStreamUnsafeWrapper<tf_CType const> fg_GetUnsafeStreamWrapper(tf_CType const &_Type)
+	inline_small TCBinaryStreamUnsafeWrapper<tf_CType const> fg_GetUnsafeStreamWrapper(DMibReturnsPart() tf_CType const &_Type)
 	{
 		return TCBinaryStreamUnsafeWrapper<tf_CType const>(_Type);
 	}
